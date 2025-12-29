@@ -1,0 +1,20 @@
+[
+    {
+        "method": "GET",
+        "path": "/api/collections/bakes/records",
+        "description": "Retrieves a paginated list of bakes. Supports powerful filtering using PocketBase syntax.",
+        "params": [
+            {
+                "name": "filter",
+                "type": "string",
+                "description": "Filter expression, e.g., (season >= 1 && result = 'Star Baker')"
+            },
+            {
+                "name": "sort",
+                "type": "string",
+                "description": "Sort expression, e.g., -season,week"
+            }
+        ],
+        "responseExample": "{\n  \"page\": 1,\n  \"perPage\": 30,\n  \"totalItems\": 144,\n  \"items\": [\n    {\n      \"id\": \"RECORD_ID\",\n      \"collectionId\": \"...\",\n      \"season\": 1,\n      \"baker\": \"Edd Kimber\",\n      \"week\": \"Cake\",\n      \"result\": \"Safe\"\n    },\n    ...\n  ]\n}"
+    }
+]
